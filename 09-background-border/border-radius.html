@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Border Radius</title>
+
+    <style>
+        .small-radius {
+            border: 2px solid black;
+            border-radius: 5px;
+
+            padding: 30px;
+            margin: 20px;
+        }
+
+        .large-radius {
+            border: 2px solid black;
+            border-radius: 25px;
+
+            padding: 30px;
+            margin: 20px;
+        }
+
+        .pill {
+            display: inline-block;
+
+            padding: 12px 30px;
+
+            background-color: lightblue;
+
+            border-radius: 999px;
+        }
+
+        .circle {
+            width: 150px;
+            height: 150px;
+
+            margin: 30px;
+
+            background-color: lightgreen;
+            border: 3px solid black;
+
+            border-radius: 50%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Border Radius</h1>
+
+    <div class="small-radius">
+        Small Border Radius
+    </div>
+
+    <div class="large-radius">
+        Large Border Radius
+    </div>
+
+    <div class="pill">
+        Pill Button
+    </div>
+
+    <div class="circle">
+        Circle
+    </div>
+
+</body>
+</html>
